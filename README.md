@@ -26,7 +26,7 @@
 | | App | What it is | Stack |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/KateMamitko/GymFlow-Showcase/main/screenshots/icon.png" width="48"/> | [**GymFlow**](https://github.com/KateMamitko/GymFlow-Showcase) | AI fitness coach & nutritionist: training plans, meal plans, calories from a photo | KMP · Compose · Firebase · Claude API · RevenueCat |
-| <img src="https://raw.githubusercontent.com/KateMamitko/LockAndLearn-Showcase/main/screenshots/icon.png" width="48"/> | [**Lock&Learn**](https://github.com/KateMamitko/LockAndLearn-Showcase) | Learn words on your lock screen: 3 languages, spaced repetition, widgets | KMP · Compose · SwiftUI widgets · Cloudflare Workers |
+| <img src="https://raw.githubusercontent.com/KateMamitko/Lock-Learn-Showcase/main/screenshots/icon.png" width="48"/> | [**Lock&Learn**](https://github.com/KateMamitko/Lock-Learn-Showcase) | Learn words on your lock screen: 3 languages, spaced repetition, widgets | KMP · Compose · SwiftUI widgets · Cloudflare Workers |
 | <img src="https://raw.githubusercontent.com/KateMamitko/LifePlanner-Showcase/main/images/icon.png" width="48"/> | [**LifePlanner**](https://github.com/KateMamitko/LifePlanner-Showcase) | Calendar and notes in one app, recurring events, widgets, biometric lock | KMP · SQLDelight · Koin · Firestore |
 
 ## 📂 Open-source projects
