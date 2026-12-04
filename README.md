@@ -42,4 +42,5 @@
 
 ## 📫 Contact
 
-<!-- Add your preferred contact: LinkedIn / Telegram / email -->
+[![Telegram](https://img.shields.io/badge/Telegram-@m__Kate__m-26A5E4?logo=telegram&logoColor=white)](https://t.me/m_Kate_m)
+[![Email](https://img.shields.io/badge/Email-katerynamamitko@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:katerynamamitko@gmail.com)
